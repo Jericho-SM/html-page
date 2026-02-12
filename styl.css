@@ -1,0 +1,88 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #1b2838;
+    color: white;
+}
+
+header {
+    background-color: #171a21;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: #c7d5e0;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: white;
+}
+
+.game-banner {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(to right, #1e293b, #020617);
+}
+
+.game-banner h1 {
+    text-align: left;
+    padding-left: 50px;
+}
+.game-banner p {
+    text-align: left;
+    padding-left: 50px;
+}
+
+.game-details {
+    padding: 50px;
+}
+
+.game-container {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.game-cover img {
+    width: 650px;
+    border-radius: 10px;
+}
+
+.game-description {
+    max-width: 600px;
+}
+
+.game-info-box {
+    background-color: #2a475e;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+.buy-button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: #5c7e10;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.buy-button:hover {
+    background-color: #6fa720;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #171a21;
+    margin-top: 50px;
+}
